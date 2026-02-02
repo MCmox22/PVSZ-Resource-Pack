@@ -1,0 +1,56 @@
+This resource pack includes custom PvZ-inspired plant item models that can be obtained in-game using Minecraft commands.
+
+These items use custom item models applied to minecraft:"any items", making them perfect for creative mode, map making, and decorative builds.
+
+
+📌 Requirements
+
+Minecraft Java Edition
+Resource pack enabled
+Commands enabled (/gamemode creative or OP permissions)
+
+
+🧾 How to Get the Custom Plants (Commands)
+Use the commands below in chat to receive the custom plant items:
+
+
+🍒 Cherry Bomb
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/cherrybomb/cherrybomb"]
+
+🌻 Sunflower
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/sunflower/sunflower"]
+
+
+❄️ Snow Pea
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/snowpea/snowpea"]
+
+
+🔁 Repeater
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/repeater/repeater"]
+
+
+🥔 Potato Mine
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/potatomine/potatomine"]
+
+
+🟢 Peashooter
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/pea/peashooter"]
+
+
+😬 Chomper
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/chomper/chomper"]
+
+
+🛡️ Wall-nut
+/give @p minecraft:paper[minecraft:item_model="minecraft:item/plants/wallnut/wallnut"]
+
+
+
+
+
+
+
+⚠️ Disclaimer
+This resource pack is fan-made and inspired by Plants vs Zombies.
+All original concepts belong to their respective owners.
+
